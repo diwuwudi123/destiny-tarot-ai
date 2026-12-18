@@ -1,5 +1,7 @@
 # Destiny Tarot AI
 
+**Languages:** [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+
 [Destiny Tarot AI](https://www.destinytarotai.com/) is a free online tarot and self-reflection platform that combines interactive 3D tarot card drawing with AI interpretations from six virtual readers.
 
 **Website:** https://www.destinytarotai.com/
